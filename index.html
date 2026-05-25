@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hostim — Managed Hosting Landing Page</title>
+    <meta
+      name="description"
+      content="A responsive hosting landing page built with HTML, CSS, Bootstrap 5 and Vanilla JavaScript."
+    />
+
+    <!-- Bootstrap 5 CSS (CDN) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons (CDN) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- =========================
+      Announcement Top Bar
+    ========================== -->
+    <div class="topbar py-2">
+      <div class="container">
+        <div class="row align-items-center g-2">
+          <div class="col-12 col-lg-auto">
+            <div class="topbar__badge d-inline-flex align-items-center gap-2">
+              <span class="topbar__label">Black Friday Sale</span>
+              <div class="countdown" data-countdown="2026-11-27T00:00:00+05:30" aria-label="Sale countdown timer">
+                <div class="countdown__item">
+                  <div class="countdown__num" data-cd="days">--</div>
+                  <div class="countdown__txt">Days</div>
+                </div>
+                <div class="countdown__item">
+                  <div class="countdown__num" data-cd="hours">--</div>
+                  <div class="countdown__txt">Hours</div>
+                </div>
+                <div class="countdown__item">
+                  <div class="countdown__num" data-cd="mins">--</div>
+                  <div class="countdown__txt">Mins</div>
+                </div>
+                <div class="countdown__item">
+                  <div class="countdown__num" data-cd="secs">--</div>
+                  <div class="countdown__txt">Secs</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg">
+            <div class="topbar__text text-center text-lg-start">
+              Save 80% on annual plans — free domain &amp; SSL included.
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-auto">
+            <div class="d-flex justify-content-center justify-content-lg-end align-items-center gap-3">
+              <a class="topbar__link" href="#pricing">View Details</a>
+              <button class="topbar__close btn btn-link p-0" type="button" aria-label="Dismiss announcement">
+                <i class="bi bi-x-lg"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================
+      Navbar
+    ========================== -->
+    <header class="site-header sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+            <span class="brand-mark" aria-hidden="true">
+              <span class="brand-mark__dot"></span>
+              <span class="brand-mark__bar"></span>
+            </span>
+            <span class="brand-text">HOSTIM</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-lg-auto gap-lg-2">
+              <li class="nav-item">
+                <a class="nav-link" href="#home"><i class="bi bi-house-door me-2" aria-hidden="true"></i>Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#domains"><i class="bi bi-diagram-3 me-2" aria-hidden="true"></i>Domains</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#hosting"><i class="bi bi-hdd-stack me-2" aria-hidden="true"></i>Hosting</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#pricing"><i class="bi bi-tags me-2" aria-hidden="true"></i>Pricing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#blog"><i class="bi bi-journal-text me-2" aria-hidden="true"></i>Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#faq"><i class="bi bi-question-circle me-2" aria-hidden="true"></i>FAQ</a>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+              <div class="dropdown">
+                <button
+                  class="btn btn-sm btn-outline-light dropdown-toggle site-nav__lang"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  EN
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><button class="dropdown-item" type="button">English</button></li>
+                  <li><button class="dropdown-item" type="button">Hindi</button></li>
+                  <li><button class="dropdown-item" type="button">Spanish</button></li>
+                </ul>
+              </div>
+
+              <div class="d-none d-lg-flex align-items-center gap-2 site-nav__icons">
+                <a class="icon-link" href="#pricing" aria-label="View cart">
+                  <i class="bi bi-bag"></i>
+                </a>
+                <a class="icon-link" href="#testimonials" aria-label="Account">
+                  <i class="bi bi-person"></i>
+                </a>
+              </div>
+
+              <a class="btn btn-glow" href="#register">Register Now</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- =========================
+        Hero Section
+      ========================== -->
+      <section id="home" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-7">
+              <div class="hero__trust d-inline-flex align-items-center gap-2">
+                <span class="hero__stars" aria-hidden="true">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </span>
+                <span class="hero__trust-text">
+                  <span class="fw-semibold">trustpilot</span>
+                  <span class="opacity-75">4.8 out of 5 based on 2937 reviews.</span>
+                </span>
+              </div>
+
+              <h1 class="hero__title mt-3">Managed hosting<br />for modern teams</h1>
+              <p class="hero__subtitle mt-3">
+                Launch in minutes with fast NVMe storage, global CDN, and 24/7 support. Scale up when your traffic
+                spikes — without changing providers.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a class="btn btn-primary btn-lg px-4" href="#pricing">Register Now</a>
+                <a class="btn btn-outline-light btn-lg px-4" href="#features">Explore Features</a>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <!-- Registration Form Card -->
+              <div id="register" class="card form-card shadow-soft border-0">
+                <div class="card-body p-4 p-xl-5">
+                  <h2 class="h5 mb-1">Start your free trial</h2>
+                  <p class="text-muted small mb-4">Registration</p>
+
+                  <form class="needs-validation" novalidate>
+                    <div class="mb-3">
+                      <label class="form-label small" for="regEmail">Email Address</label>
+                      <input class="form-control form-control-lg" id="regEmail" type="email" required />
+                      <div class="invalid-feedback">Please enter a valid email.</div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label small" for="regPassword">Password</label>
+                      <input class="form-control form-control-lg" id="regPassword" type="password" minlength="6" required />
+                      <div class="invalid-feedback">Password should be at least 6 characters.</div>
+                    </div>
+
+                    <button class="btn btn-accent w-100 btn-lg" type="submit">Register Now</button>
+
+                    <div class="text-center my-3 text-muted small">or Sign up with</div>
+
+                    <div class="d-grid gap-2">
+                      <button class="btn btn-outline-secondary btn-lg" type="button">
+                        <i class="bi bi-google me-2"></i>Google
+                      </button>
+                      <button class="btn btn-outline-secondary btn-lg" type="button">
+                        <i class="bi bi-facebook me-2"></i>Facebook
+                      </button>
+                    </div>
+
+                    <p class="text-muted small mt-3 mb-0">
+                      30-day free trial requires valid credit card. By signing up, you agree to the
+                      <a href="#!" class="link-primary">Terms of Service</a>.
+                    </p>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Hosting Category Cards -->
+          <div class="row g-3 hero-categories">
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <div class="mini-card__icon"><i class="bi bi-hdd-stack"></i></div>
+                <div class="mini-card__title">Managed Hosting</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <div class="mini-card__icon"><i class="bi bi-wordpress"></i></div>
+                <div class="mini-card__title">WordPress Hosting</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <div class="mini-card__icon"><i class="bi bi-box"></i></div>
+                <div class="mini-card__title">Joomla Hosting</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <div class="mini-card__icon"><i class="bi bi-diagram-3"></i></div>
+                <div class="mini-card__title">Drupal Hosting</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Background Decorations -->
+        <div class="hero-decor hero-decor--glow" aria-hidden="true"></div>
+        <div class="hero-decor hero-decor--orb" aria-hidden="true"></div>
+      </section>
+
+      <!-- =========================
+        Hosting Products Section
+      ========================== -->
+      <section id="hosting" class="section-pad bg-soft">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Get More Power With Our Web<br />Hosting Products</h2>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card plan-card h-100 border-0 shadow-soft">
+                <div class="card-body p-4">
+                  <div class="plan-card__icon mb-3"><i class="bi bi-cpu"></i></div>
+                  <h3 class="h6 mb-1">Premium Web Hosting</h3>
+                  <p class="text-muted small mb-3">Best for personal &amp; small business websites.</p>
+                  <div class="plan-card__price">
+                    <span class="plan-card__from">From</span>
+                    <span class="plan-card__amount">$4.08</span>
+                    <span class="plan-card__per">/mo</span>
+                  </div>
+                  <ul class="list-unstyled small mt-3 mb-4 plan-card__list">
+                    <li><i class="bi bi-check2"></i> Free SSL certificate</li>
+                    <li><i class="bi bi-check2"></i> 1-click WordPress install</li>
+                    <li><i class="bi bi-check2"></i> Daily backups</li>
+                  </ul>
+                  <a class="btn btn-primary w-100" href="#pricing">View All Plans</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card plan-card h-100 border-0 shadow-soft">
+                <div class="card-body p-4">
+                  <div class="plan-card__icon mb-3"><i class="bi bi-hdd-network"></i></div>
+                  <h3 class="h6 mb-1">Managed VPS Servers</h3>
+                  <p class="text-muted small mb-3">Dedicated resources for growing projects.</p>
+                  <div class="plan-card__price">
+                    <span class="plan-card__from">From</span>
+                    <span class="plan-card__amount">$8.97</span>
+                    <span class="plan-card__per">/mo</span>
+                  </div>
+                  <ul class="list-unstyled small mt-3 mb-4 plan-card__list">
+                    <li><i class="bi bi-check2"></i> Full root access</li>
+                    <li><i class="bi bi-check2"></i> SSD storage</li>
+                    <li><i class="bi bi-check2"></i> 24/7 monitoring</li>
+                  </ul>
+                  <a class="btn btn-primary w-100" href="#pricing">View All Plans</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card plan-card h-100 border-0 shadow-soft">
+                <div class="card-body p-4">
+                  <div class="plan-card__icon mb-3"><i class="bi bi-cloud"></i></div>
+                  <h3 class="h6 mb-1">Enterprise Cloud Servers</h3>
+                  <p class="text-muted small mb-3">High availability and scalable performance.</p>
+                  <div class="plan-card__price">
+                    <span class="plan-card__from">From</span>
+                    <span class="plan-card__amount">$45.05</span>
+                    <span class="plan-card__per">/mo</span>
+                  </div>
+                  <ul class="list-unstyled small mt-3 mb-4 plan-card__list">
+                    <li><i class="bi bi-check2"></i> Auto-scaling</li>
+                    <li><i class="bi bi-check2"></i> Global CDN</li>
+                    <li><i class="bi bi-check2"></i> Managed updates</li>
+                  </ul>
+                  <a class="btn btn-primary w-100" href="#pricing">View All Plans</a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card plan-card h-100 border-0 shadow-soft">
+                <div class="card-body p-4">
+                  <div class="plan-card__icon mb-3"><i class="bi bi-server"></i></div>
+                  <h3 class="h6 mb-1">Dedicated Servers</h3>
+                  <p class="text-muted small mb-3">Maximum power, security and control.</p>
+                  <div class="plan-card__price">
+                    <span class="plan-card__from">From</span>
+                    <span class="plan-card__amount">$55.31</span>
+                    <span class="plan-card__per">/mo</span>
+                  </div>
+                  <ul class="list-unstyled small mt-3 mb-4 plan-card__list">
+                    <li><i class="bi bi-check2"></i> Dedicated IP</li>
+                    <li><i class="bi bi-check2"></i> DDoS protection</li>
+                    <li><i class="bi bi-check2"></i> Premium support</li>
+                  </ul>
+                  <a class="btn btn-primary w-100" href="#pricing">View All Plans</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Features Strip -->
+          <div id="features" class="row g-3 mt-4 features-strip">
+            <div class="col-12 col-md-4">
+              <div class="feature-pill">
+                <span class="feature-pill__icon"><i class="bi bi-arrow-left-right"></i></span>
+                <span class="feature-pill__text">Free Website Migration Service</span>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="feature-pill">
+                <span class="feature-pill__icon"><i class="bi bi-speedometer2"></i></span>
+                <span class="feature-pill__text">Designed For Best Performance</span>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="feature-pill">
+                <span class="feature-pill__icon"><i class="bi bi-shield-check"></i></span>
+                <span class="feature-pill__text">Keeping Your Data Safe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        Get Started Fast & Easily
+      ========================== -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6">
+              <h2 class="section-title text-start">
+                Get Started Fast &amp; Easily<br />
+                with Best Hosting
+              </h2>
+              <p class="text-muted mt-3">
+                Seamlessly deliver value-added intellectual capital rather than intuitive markets. Energistically
+                prioritize performance-based expertise while visionary applications. Dramatically scale solutions.
+              </p>
+
+              <div class="row g-3 mt-4">
+                <div class="col-12 col-md-6">
+                  <div class="info-card">
+                    <div class="info-card__icon"><i class="bi bi-rocket-takeoff"></i></div>
+                    <div>
+                      <div class="info-card__title">Quick Setup</div>
+                      <div class="info-card__text">Launch your site in minutes with guided steps.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <div class="info-card">
+                    <div class="info-card__icon"><i class="bi bi-sliders"></i></div>
+                    <div>
+                      <div class="info-card__title">Easy Control</div>
+                      <div class="info-card__text">Manage domains, email and SSL in one place.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <div class="info-card">
+                    <div class="info-card__icon"><i class="bi bi-cloud-arrow-up"></i></div>
+                    <div>
+                      <div class="info-card__title">Instant Deploy</div>
+                      <div class="info-card__text">One-click installs for popular CMS platforms.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <div class="info-card">
+                    <div class="info-card__icon"><i class="bi bi-headset"></i></div>
+                    <div>
+                      <div class="info-card__title">24/7 Support</div>
+                      <div class="info-card__text">Real people ready to help, day or night.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="illustration-card">
+                <div class="illustration-card__img" aria-hidden="true">
+                  <!-- Decorative inline SVG illustration (no external assets required) -->
+                  <svg viewBox="0 0 520 360" role="img" aria-label="Hosting illustration">
+                    <defs>
+                      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#1b5cff" />
+                        <stop offset="1" stop-color="#ff2d8d" />
+                      </linearGradient>
+                    </defs>
+                    <rect x="40" y="70" width="230" height="210" rx="22" fill="#0b2a66" />
+                    <rect x="62" y="95" width="186" height="22" rx="11" fill="#123b87" />
+                    <rect x="62" y="132" width="186" height="22" rx="11" fill="#123b87" />
+                    <rect x="62" y="169" width="186" height="22" rx="11" fill="#123b87" />
+                    <circle cx="255" cy="80" r="44" fill="url(#g1)" opacity=".9" />
+                    <rect x="305" y="95" width="170" height="140" rx="22" fill="#f4f7ff" />
+                    <path
+                      d="M335 165c0-30 25-55 55-55 19 0 36 10 46 25 3-1 7-1 11-1 21 0 38 17 38 38s-17 38-38 38H360c-14 0-25-11-25-25z"
+                      fill="#e7edff"
+                    />
+                    <path
+                      d="M405 110c-30 0-55 25-55 55 0 14 11 25 25 25h87c21 0 38-17 38-38s-17-38-38-38c-4 0-8 0-11 1-10-15-27-25-46-25z"
+                      fill="#1b5cff"
+                      opacity=".12"
+                    />
+                    <rect x="330" y="250" width="145" height="22" rx="11" fill="url(#g1)" />
+                    <circle cx="120" cy="300" r="26" fill="#ff2d8d" opacity=".15" />
+                    <circle cx="450" cy="70" r="30" fill="#1b5cff" opacity=".12" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        Site Builder Cards Section
+      ========================== -->
+      <section class="section-pad bg-soft" id="domains">
+        <div class="container">
+          <div class="row align-items-end mb-4 g-3">
+            <div class="col-lg-7">
+              <h2 class="section-title text-start">Build a Beautiful Site Faster</h2>
+              <p class="text-muted mb-0">
+                Choose a website builder or CMS. Import your existing site and keep everything running smoothly.
+              </p>
+            </div>
+            <div class="col-lg-5 text-lg-end">
+              <a class="btn btn-outline-primary" href="#!">See All Integrations</a>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="builder-card h-100">
+                <div class="builder-card__top">
+                  <div class="builder-card__logo"><i class="bi bi-wordpress"></i></div>
+                  <div>
+                    <div class="builder-card__title">WordPress</div>
+                    <div class="builder-card__meta">1-click install • Auto updates</div>
+                  </div>
+                </div>
+                <p class="builder-card__text">
+                  Start with flexible themes, plugins and tools designed for speed.
+                </p>
+                <a class="builder-card__link" href="#!">Learn more <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="builder-card h-100">
+                <div class="builder-card__top">
+                  <div class="builder-card__logo"><i class="bi bi-brush"></i></div>
+                  <div>
+                    <div class="builder-card__title">Drag &amp; Drop Builder</div>
+                    <div class="builder-card__meta">Templates • Sections • Blocks</div>
+                  </div>
+                </div>
+                <p class="builder-card__text">
+                  Create pages easily with pre-built sections and responsive layouts.
+                </p>
+                <a class="builder-card__link" href="#!">Learn more <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="builder-card h-100">
+                <div class="builder-card__top">
+                  <div class="builder-card__logo"><i class="bi bi-cart3"></i></div>
+                  <div>
+                    <div class="builder-card__title">Online Store</div>
+                    <div class="builder-card__meta">Payments • Shipping • SEO</div>
+                  </div>
+                </div>
+                <p class="builder-card__text">
+                  Launch a store with optimized checkout and built-in analytics.
+                </p>
+                <a class="builder-card__link" href="#!">Learn more <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        Cloudflare Security Section
+      ========================== -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6 order-lg-2">
+              <h2 class="section-title text-start">Cloudflare-Powered Security</h2>
+              <p class="text-muted mt-3">
+                Protect your website with advanced firewall rules, bot protection and global CDN caching—enabled by
+                default.
+              </p>
+
+              <div class="row g-3 mt-4">
+                <div class="col-12">
+                  <div class="bullet-card">
+                    <i class="bi bi-shield-lock bullet-card__icon"></i>
+                    <div>
+                      <div class="bullet-card__title">WAF &amp; DDoS protection</div>
+                      <div class="bullet-card__text">Block malicious traffic and defend against attacks automatically.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="bullet-card">
+                    <i class="bi bi-globe bullet-card__icon"></i>
+                    <div>
+                      <div class="bullet-card__title">Global CDN acceleration</div>
+                      <div class="bullet-card__text">Serve content faster worldwide with edge caching.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="bullet-card">
+                    <i class="bi bi-lock bullet-card__icon"></i>
+                    <div>
+                      <div class="bullet-card__title">Free SSL &amp; automatic HTTPS</div>
+                      <div class="bullet-card__text">Encrypt traffic in one click and keep it renewed.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-4 d-flex gap-3 flex-wrap">
+                <a class="btn btn-primary" href="#pricing">See Pricing</a>
+                <a class="btn btn-outline-primary" href="#!">Security Details</a>
+              </div>
+            </div>
+
+            <div class="col-lg-6 order-lg-1">
+              <div class="security-panel shadow-soft">
+                <div class="security-panel__header">
+                  <div class="d-flex align-items-center gap-2">
+                    <span class="status-dot"></span>
+                    <span class="fw-semibold">Security Status</span>
+                  </div>
+                  <span class="badge text-bg-success">Protected</span>
+                </div>
+                <div class="security-panel__body">
+                  <div class="metric">
+                    <div class="metric__label">Threats blocked</div>
+                    <div class="metric__value">18,392</div>
+                  </div>
+                  <div class="metric">
+                    <div class="metric__label">Cached requests</div>
+                    <div class="metric__value">92%</div>
+                  </div>
+                  <div class="metric">
+                    <div class="metric__label">SSL health</div>
+                    <div class="metric__value">Excellent</div>
+                  </div>
+                </div>
+                <div class="security-panel__footer">
+                  <div class="small text-muted">Last scan: <span data-now-date>--</span></div>
+                  <a class="btn btn-sm btn-accent" href="#!">Run Scan</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        Powerful Features Grid
+      ========================== -->
+      <section class="section-pad bg-soft">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Powerful Hosting Features</h2>
+            <p class="text-muted mb-0">Everything you need for performance, security and growth.</p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="feature-card h-100">
+                <div class="feature-card__icon"><i class="bi bi-lightning-charge"></i></div>
+                <div class="feature-card__title">Ultra-fast SSD</div>
+                <div class="feature-card__text">Optimized stack with caching for quick load times.</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="feature-card h-100">
+                <div class="feature-card__icon"><i class="bi bi-arrow-repeat"></i></div>
+                <div class="feature-card__title">Daily Backups</div>
+                <div class="feature-card__text">Automated backups with easy restore points.</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="feature-card h-100">
+                <div class="feature-card__icon"><i class="bi bi-shield-check"></i></div>
+                <div class="feature-card__title">Secure by Default</div>
+                <div class="feature-card__text">Firewall, malware scanning and SSL included.</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="feature-card h-100">
+                <div class="feature-card__icon"><i class="bi bi-graph-up"></i></div>
+                <div class="feature-card__title">Resource Monitoring</div>
+                <div class="feature-card__text">Track CPU, memory and traffic in real time.</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="feature-card h-100">
+                <div class="feature-card__icon"><i class="bi bi-plug"></i></div>
+                <div class="feature-card__title">Developer Tools</div>
+                <div class="feature-card__text">SSH access, Git deploys and staging included.</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="feature-card h-100">
+                <div class="feature-card__icon"><i class="bi bi-headset"></i></div>
+                <div class="feature-card__title">Priority Support</div>
+                <div class="feature-card__text">Chat and ticket support, 24/7.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        Pricing Section
+      ========================== -->
+      <section id="pricing" class="section-pad">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Simple Pricing, Powerful Value</h2>
+            <p class="text-muted mb-0">Pick a plan that fits your needs. Upgrade anytime.</p>
+          </div>
+
+          <div class="row g-4 align-items-stretch">
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="price-card h-100">
+                <div class="price-card__header">
+                  <div class="price-card__name">Starter</div>
+                  <div class="price-card__price">$3.99 <span>/mo</span></div>
+                  <div class="price-card__sub">For new websites &amp; blogs</div>
+                </div>
+                <ul class="price-card__list">
+                  <li><i class="bi bi-check2"></i> 1 Website</li>
+                  <li><i class="bi bi-check2"></i> 10 GB SSD</li>
+                  <li><i class="bi bi-check2"></i> Free SSL</li>
+                  <li><i class="bi bi-check2"></i> Weekly backups</li>
+                </ul>
+                <a class="btn btn-outline-primary w-100" href="#register">Choose Starter</a>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="price-card price-card--featured h-100">
+                <div class="price-card__ribbon">Most Popular</div>
+                <div class="price-card__header">
+                  <div class="price-card__name">Business</div>
+                  <div class="price-card__price">$7.99 <span>/mo</span></div>
+                  <div class="price-card__sub">For growing businesses</div>
+                </div>
+                <ul class="price-card__list">
+                  <li><i class="bi bi-check2"></i> 20 Websites</li>
+                  <li><i class="bi bi-check2"></i> 50 GB SSD</li>
+                  <li><i class="bi bi-check2"></i> Free SSL + CDN</li>
+                  <li><i class="bi bi-check2"></i> Daily backups</li>
+                  <li><i class="bi bi-check2"></i> Staging environment</li>
+                </ul>
+                <a class="btn btn-accent w-100" href="#register">Choose Business</a>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="price-card h-100">
+                <div class="price-card__header">
+                  <div class="price-card__name">Enterprise</div>
+                  <div class="price-card__price">$19.99 <span>/mo</span></div>
+                  <div class="price-card__sub">For high traffic &amp; teams</div>
+                </div>
+                <ul class="price-card__list">
+                  <li><i class="bi bi-check2"></i> Unlimited sites</li>
+                  <li><i class="bi bi-check2"></i> 200 GB SSD</li>
+                  <li><i class="bi bi-check2"></i> Dedicated IP</li>
+                  <li><i class="bi bi-check2"></i> Advanced WAF</li>
+                  <li><i class="bi bi-check2"></i> Priority support</li>
+                </ul>
+                <a class="btn btn-outline-primary w-100" href="#register">Choose Enterprise</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="trust-strip mt-5">
+            <div class="row g-3 align-items-center">
+              <div class="col-12 col-lg-4">
+                <div class="trust-strip__title">Trusted by teams worldwide</div>
+                <div class="trust-strip__sub text-muted small">99.9% uptime • 24/7 support • Secure payments</div>
+              </div>
+              <div class="col-12 col-lg-8">
+                <div class="logo-strip">
+                  <div class="logo-pill">Apeiron</div>
+                  <div class="logo-pill">Nimbus</div>
+                  <div class="logo-pill">CloudNine</div>
+                  <div class="logo-pill">Stackly</div>
+                  <div class="logo-pill">Orbit</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        Testimonials Section
+      ========================== -->
+      <section id="testimonials" class="section-pad bg-soft">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Loved by Customers</h2>
+            <p class="text-muted mb-0">Real feedback from people who host with us.</p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <figure class="testimonial h-100">
+                <div class="testimonial__stars" aria-hidden="true">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <blockquote class="testimonial__quote mt-3 mb-4">
+                  “Super fast setup and the support team is incredibly responsive. My site loads noticeably quicker.”
+                </blockquote>
+                <figcaption class="testimonial__author">
+                  <div class="avatar" aria-hidden="true">AR</div>
+                  <div>
+                    <div class="fw-semibold">Aarav R.</div>
+                    <div class="text-muted small">Startup Founder</div>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <figure class="testimonial h-100">
+                <div class="testimonial__stars" aria-hidden="true">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <blockquote class="testimonial__quote mt-3 mb-4">
+                  “Migration was smooth and painless. We moved three websites with zero downtime.”
+                </blockquote>
+                <figcaption class="testimonial__author">
+                  <div class="avatar" aria-hidden="true">SM</div>
+                  <div>
+                    <div class="fw-semibold">Sana M.</div>
+                    <div class="text-muted small">Marketing Lead</div>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <figure class="testimonial h-100">
+                <div class="testimonial__stars" aria-hidden="true">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <blockquote class="testimonial__quote mt-3 mb-4">
+                  “The dashboard is clean and simple. I can manage everything without being technical.”
+                </blockquote>
+                <figcaption class="testimonial__author">
+                  <div class="avatar" aria-hidden="true">PK</div>
+                  <div>
+                    <div class="fw-semibold">Priya K.</div>
+                    <div class="text-muted small">Small Business Owner</div>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        CTA Banner Section
+      ========================== -->
+      <section class="cta-banner">
+        <div class="container">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-8">
+              <h2 class="cta-banner__title">Ready to launch your next website?</h2>
+              <p class="cta-banner__text mb-0">Start free, upgrade anytime. Cancel whenever you want.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a class="btn btn-light btn-lg px-4" href="#register">Start Free Trial</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        FAQ Accordion Section
+      ========================== -->
+      <section id="faq" class="section-pad">
+        <div class="container">
+          <div class="row align-items-end mb-4 g-3">
+            <div class="col-lg-7">
+              <h2 class="section-title text-start">Frequently Asked Questions</h2>
+              <p class="text-muted mb-0">Everything you need to know before you start.</p>
+            </div>
+            <div class="col-lg-5 text-lg-end">
+              <a class="btn btn-outline-primary" href="#!"><i class="bi bi-chat-dots me-2"></i>Contact Support</a>
+            </div>
+          </div>
+
+          <div class="accordion faq-accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="true" aria-controls="faqCollapseOne">
+                  Do you offer a free trial?
+                </button>
+              </h3>
+              <div id="faqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="faqOne" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes. You can try hosting free for 30 days. A valid payment method may be required to prevent abuse.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                  Can you migrate my website?
+                </button>
+              </h3>
+              <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqTwo" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Absolutely. Our team can migrate your site for free. We schedule the move to minimize downtime.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                  Is SSL included with all plans?
+                </button>
+              </h3>
+              <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqThree" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes. Every plan includes free SSL certificates with automatic renewal.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqFour">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+                  What kind of support do you provide?
+                </button>
+              </h3>
+              <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqFour" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We provide 24/7 support via chat and tickets. Business and Enterprise plans include priority support.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+        Latest Articles / Blog Section
+      ========================== -->
+      <section id="blog" class="section-pad bg-soft">
+        <div class="container">
+          <div class="row align-items-end mb-4 g-3">
+            <div class="col-lg-7">
+              <h2 class="section-title text-start">Latest Articles</h2>
+              <p class="text-muted mb-0">Tips, guides and best practices for hosting and performance.</p>
+            </div>
+            <div class="col-lg-5 text-lg-end">
+              <a class="btn btn-outline-primary" href="#!">View All Articles</a>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card blog-card h-100 border-0 shadow-soft">
+                <div class="blog-card__thumb" aria-hidden="true">
+                  <div class="blog-card__thumb-inner">
+                    <i class="bi bi-journal-text"></i>
+                  </div>
+                </div>
+                <div class="card-body p-4">
+                  <div class="blog-card__meta">
+                    <span class="badge text-bg-light">Performance</span>
+                    <span class="text-muted small">• 5 min read</span>
+                  </div>
+                  <h3 class="h6 mt-2 mb-2">How to improve your website speed in 2026</h3>
+                  <p class="text-muted small mb-3">A practical checklist to reduce load time and boost SEO.</p>
+                  <a class="text-decoration-none fw-semibold" href="#!">Read More <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card blog-card h-100 border-0 shadow-soft">
+                <div class="blog-card__thumb" aria-hidden="true">
+                  <div class="blog-card__thumb-inner">
+                    <i class="bi bi-shield-check"></i>
+                  </div>
+                </div>
+                <div class="card-body p-4">
+                  <div class="blog-card__meta">
+                    <span class="badge text-bg-light">Security</span>
+                    <span class="text-muted small">• 6 min read</span>
+                  </div>
+                  <h3 class="h6 mt-2 mb-2">Website security basics: SSL, WAF and backups</h3>
+                  <p class="text-muted small mb-3">Understand the essentials that keep your data protected.</p>
+                  <a class="text-decoration-none fw-semibold" href="#!">Read More <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card blog-card h-100 border-0 shadow-soft">
+                <div class="blog-card__thumb" aria-hidden="true">
+                  <div class="blog-card__thumb-inner">
+                    <i class="bi bi-cloud"></i>
+                  </div>
+                </div>
+                <div class="card-body p-4">
+                  <div class="blog-card__meta">
+                    <span class="badge text-bg-light">Cloud</span>
+                    <span class="text-muted small">• 4 min read</span>
+                  </div>
+                  <h3 class="h6 mt-2 mb-2">Choosing between VPS and Cloud hosting</h3>
+                  <p class="text-muted small mb-3">Compare resources, scaling and cost to pick the right plan.</p>
+                  <a class="text-decoration-none fw-semibold" href="#!">Read More <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+      Footer Section
+    ========================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-4">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span class="brand-mark" aria-hidden="true">
+                <span class="brand-mark__dot"></span>
+                <span class="brand-mark__bar"></span>
+              </span>
+              <span class="brand-text">HOSTIM</span>
+            </div>
+            <p class="text-muted mb-4">
+              Hosting that stays out of your way: fast, secure, and easy to manage.
+            </p>
+            <div class="d-flex gap-2 footer-social">
+              <a class="footer-social__link" href="#!" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              <a class="footer-social__link" href="#!" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a class="footer-social__link" href="#!" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a class="footer-social__link" href="#!" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-2">
+            <h3 class="footer-title">Links</h3>
+            <ul class="list-unstyled footer-links">
+              <li>
+                <a href="#home"><i class="bi bi-house-door me-2" aria-hidden="true"></i>Home</a>
+              </li>
+              <li>
+                <a href="#pricing"><i class="bi bi-tags me-2" aria-hidden="true"></i>Pricing</a>
+              </li>
+              <li>
+                <a href="#features"><i class="bi bi-grid me-2" aria-hidden="true"></i>Features</a>
+              </li>
+              <li>
+                <a href="#faq"><i class="bi bi-question-circle me-2" aria-hidden="true"></i>FAQ</a>
+              </li>
+              <li>
+                <a href="#blog"><i class="bi bi-journal-text me-2" aria-hidden="true"></i>Blog</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-lg-2">
+            <h3 class="footer-title">Services</h3>
+            <ul class="list-unstyled footer-links">
+              <li>
+                <a href="#hosting"><i class="bi bi-globe2 me-2" aria-hidden="true"></i>Web Hosting</a>
+              </li>
+              <li>
+                <a href="#hosting"><i class="bi bi-hdd-rack me-2" aria-hidden="true"></i>VPS Hosting</a>
+              </li>
+              <li>
+                <a href="#hosting"><i class="bi bi-cloud me-2" aria-hidden="true"></i>Cloud Hosting</a>
+              </li>
+              <li>
+                <a href="#hosting"><i class="bi bi-server me-2" aria-hidden="true"></i>Dedicated Servers</a>
+              </li>
+              <li>
+                <a href="#domains"><i class="bi bi-diagram-3 me-2" aria-hidden="true"></i>Domains</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <h3 class="footer-title">Newsletter</h3>
+            <p class="text-muted small">Get product updates and hosting tips in your inbox.</p>
+            <form class="row g-2">
+              <div class="col-12 col-md-8">
+                <label class="visually-hidden" for="newsletterEmail">Email</label>
+                <input
+                  id="newsletterEmail"
+                  type="email"
+                  class="form-control form-control-lg"
+                  placeholder="Enter email"
+                />
+              </div>
+              <div class="col-12 col-md-4 d-grid">
+                <button class="btn btn-accent btn-lg" type="button">Subscribe</button>
+              </div>
+            </form>
+
+            <div class="footer-payments mt-4">
+              <span class="footer-payments__label">We accept</span>
+              <div class="footer-payments__icons" aria-label="Payment methods">
+                <span class="pay-icon"><i class="bi bi-credit-card-2-front me-2" aria-hidden="true"></i>VISA</span>
+                <span class="pay-icon"><i class="bi bi-credit-card me-2" aria-hidden="true"></i>MC</span>
+                <span class="pay-icon"><i class="bi bi-credit-card-fill me-2" aria-hidden="true"></i>AMEX</span>
+                <span class="pay-icon"><i class="bi bi-qr-code me-2" aria-hidden="true"></i>UPI</span>
+                <span class="pay-icon"><i class="bi bi-wallet2 me-2" aria-hidden="true"></i>PAY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-divider my-4" />
+
+        <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-muted">
+          <div>© <span data-year>2026</span> Hostim. All rights reserved.</div>
+          <div class="d-flex gap-3">
+            <a class="footer-legal" href="#!">Privacy Policy</a>
+            <a class="footer-legal" href="#!">Terms</a>
+            <a class="footer-legal" href="#!">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle (CDN) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
